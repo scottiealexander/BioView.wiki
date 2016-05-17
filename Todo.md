@@ -4,3 +4,4 @@
 * save the directory of the last loaded image and being the image loading UI there
 * allow the user to select the color for cell circles / labels
 * add process for increasing java heap to the wiki
+* add procedure for setting up git for both windows and mac to wiki
