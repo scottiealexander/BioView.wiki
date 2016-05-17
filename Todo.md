@@ -7,3 +7,6 @@
 * add procedure for setting up git for both windows and mac to wiki
 * clone repo for mac:
     * git clone git://github.com/scottiealexander/BioView.git BioView
+* fix error in DumpInfo: not function datetime for input of type char
+* test saveing and loading of data
+* check inconsistent slice ranges between user spec and loaded from roi file
