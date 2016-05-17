@@ -5,3 +5,5 @@
 * allow the user to select the color for cell circles / labels
 * add process for increasing java heap to the wiki
 * add procedure for setting up git for both windows and mac to wiki
+* clone repo for mac:
+    * git clone git://github.com/scottiealexander/BioView.git BioView
