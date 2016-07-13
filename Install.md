@@ -1,0 +1,28 @@
+### Install git
+
+#### Windows
+1. Download Git for Windows from [https://git-for-windows.github.io/](https://git-for-windows.github.io/)
+2. In the install process make **sure** to mark **"Use Git from the Windows Command Prompt"** otherwise just accept all default responses.
+3. Launch Matlab, type `!git` and press [Enter], if you get a bunch of text it worked!
+
+#### Mac OSX
+There are two options for OSX (I do not have access to a Mac so both are untested)
+
+##### Via XCode
+1. Open Terminal.app (search for it with spotlight or look in your applications folder)
+2. Type `git` and press [Enter]. If git is installed you will see a bunch of text (in which case your done!), otherwise you *should* be prompted to install **Xcode Command Line Tools**, which you should do. That *should* be all you need.
+
+##### Via Git-SCM
+1. Download Git from [https://git-scm.com/downloads](https://git-scm.com/downloads)
+2. Follow the instructions (if you are given an option to install for command line or "terminal" or anything like that, do so)
+
+### Clone the BioView repository
+1. Launch Matlab and navigate to the folder in which you would like to install BioView
+2. In the Matlab command window, type `!git clone https://github.com/scottiealexander/BioView.git` and press [Enter]. This will install BioView in a folder called 'BioView' (how original...) in the folder that you are in.
+
+### To update
+1. Launch Matlab, navigate to the BioView install folder (where the file BioView.m is located).
+2. In the Matlab command window type `Update()` and press [Enter].
+3. If all goes well you **should** see a message with the word "SUCCESS".
+4. If the update fails, please email the developer (i.e. me).
+3. 
