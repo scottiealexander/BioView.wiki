@@ -25,4 +25,3 @@ There are two options for OSX (I do not have access to a Mac so both are unteste
 2. In the Matlab command window type `Update()` and press [Enter].
 3. If all goes well you **should** see a message with the word "SUCCESS".
 4. If the update fails, please email the developer (i.e. me).
-3. 
