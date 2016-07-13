@@ -1,3 +1,4 @@
 # BioView wiki
 
-This wiki is underdevelopment. Please check back later for information.
+### Installing
+[Install wiki page](https://github.com/scottiealexander/BioView/wiki/Install)
