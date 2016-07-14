@@ -20,7 +20,7 @@ There are two options for OSX (I do not have access to a Mac so both are unteste
 1. Launch Matlab and navigate to the folder in which you would like to install BioView
 2. In the Matlab command window, type `!git clone https://github.com/scottiealexander/BioView.git` and press [Enter]. This will install BioView in a folder called 'BioView' (how original...) in the folder that you are in.
 
-## To update
+## Updates
 1. Launch Matlab, navigate to the new BioView install folder (from step 2 above, where the file BioView.m is located).
 2. In the Matlab command window type `Update()` and press [Enter].
 3. If all goes well you **should** see a message with the word "SUCCESS".
