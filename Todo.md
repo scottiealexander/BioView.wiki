@@ -1,11 +1,9 @@
 ### BioView todo list
-
+* Allow user to directly load .mat files
+* Handle clashes between loaded vsi file and path_im in .mat file
+* check file paths in loaded .mat files for existance
 * channel name -> index mapping is in the wrong order
-* save the directory of the last loaded image and being the image loading UI there
-* allow the user to select the color for cell circles / labels
 * add process for increasing java heap to the wiki
 * add procedure for setting up git for both windows and mac to wiki
-* clone repo for mac:
-    * git clone git://github.com/scottiealexander/BioView.git BioView
 * test saving and loading of data
 * check inconsistent slice ranges between user spec and loaded roi file
