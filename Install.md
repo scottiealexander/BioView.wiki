@@ -21,9 +21,13 @@ You should verify that you installed **git** properly by launching Matlab, then 
 ## Step 2: Clone the BioView repository
 1. Launch Matlab and navigate to the folder in which you would like to install BioView, on Mac OSX this might be `/Users/<your_name>/Documents/MATLAB/`, on Windows this might be `C:\Users\<your_name>\Documents\MATLAB\`.
 2. In the Matlab command window, type `!git clone https://github.com/scottiealexander/BioView.git` and press [Enter]. This will install BioView in a folder called 'BioView' (how original...) in the folder that you are in.
+3. For subsequent steps, the BioView folder that you just created will be refereed to as the "BioView install folder".
 
-## Step 3+: To update BioVIew
-1. Launch Matlab, navigate to the new BioView install folder (from step 2 above, where the file BioView.m is located).
+## Step 3: Acquire **LOCI_TOOLS**
+1. Download **LOCI_TOOLS** from the [Bio-Formats](https://downloads.openmicroscopy.org/bio-formats/5.1.10/) website, or for direct download [HERE](https://downloads.openmicroscopy.org/bio-formats/5.1.10/artifacts/loci_tools.jar). The file **loci_tools.jar** must be placed in the BioView install folder (see Step 2). 
+
+## To update BioVIew
+1. Launch Matlab, navigate to the new BioView install folder (see Step 2).
 2. In the Matlab command window type `Update()` and press [Enter].
 3. If all goes well you **should** see a message with the word "SUCCESS".
 4. If the update fails, please email the developer (i.e. me).
