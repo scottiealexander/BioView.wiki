@@ -25,7 +25,7 @@ You should verify that you installed **git** properly by launching Matlab, then 
 
 ## Step 3: Acquire **LOCI_TOOLS**
 1. Download **LOCI_TOOLS** from the [Bio-Formats](https://downloads.openmicroscopy.org/bio-formats/5.1.10/) website, or for direct download [HERE](https://downloads.openmicroscopy.org/bio-formats/5.1.10/artifacts/loci_tools.jar).
-2. Move the file **loci_tools.jar** to the BioView install folder (see Step 2). BioView will **not** unless it can find loci_tool.jar.
+2. Move the file **loci_tools.jar** to the BioView install folder (see Step 2). BioView will **not** work unless it can find loci_tool.jar.
 
 ## To update BioVIew
 1. Launch Matlab, navigate to the new BioView install folder (see Step 2).
